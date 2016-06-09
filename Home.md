@@ -4,7 +4,7 @@ show-holiday-in-google-calendar は、Google Calendar(webインターフェー�
 日本の祝日名の表示と、土日祝日の背景色の変更を行う。
 月ビューと２週間ビューのみの対応。
 
-![show-holiday-in-google-calendar](https://raw.github.com/wiki/draqoon/show-holiday-in-google-calendar/images/screenshot.png)
+![show-holiday-in-google-calendar](https://raw.github.com/wiki/draqoon/show-holiday-in-google-calendar/images/screenshot1.png)
 
 
 
@@ -23,3 +23,6 @@ show-holiday-in-google-calendar は、Google Calendar(webインターフェー�
 
 1. [リンク](https://github.com/draqoon/chrome-userscripts/raw/master/show-holiday-in-google-calendar.user.js)をクリックし、ユーザースクリプトをインストールする。
 
+## 初期設定
+
+1. Google API Console で有効なAPIキーを作成し、登録します。
